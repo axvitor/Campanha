@@ -5,7 +5,7 @@ import type { Acao, Campanha, ISODate, TipoAcao } from './tipos'
 export const ETAPAS = [
   { nome: 'Criação de copies', prazo: 5, responsavel: 'Bel', botao: 'Feito' },
   { nome: 'Criação de criativos', prazo: 10, responsavel: 'Ju', botao: 'Feito' },
-  { nome: 'Aprovação', prazo: 3, responsavel: 'Você', botao: 'Aprovado' },
+  { nome: 'Aprovação', prazo: 3, responsavel: 'Bel', botao: 'Aprovado' },
   { nome: 'Publicação', prazo: 5, responsavel: 'Bel', botao: 'Publicado' },
 ] as const
 
