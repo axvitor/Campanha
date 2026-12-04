@@ -28,6 +28,11 @@ create policy "todos leem" on public.campanhas
 create policy "editores escrevem" on public.campanhas
   for all to authenticated using (public.pode_editar()) with check (public.pode_editar());
 
+-- Projetos novos do Supabase não liberam as tabelas para o site sozinhos.
+grant select on public.campanhas to anon, authenticated;
+grant insert, update, delete on public.campanhas to authenticated;
+grant execute on function public.pode_editar() to authenticated;
+
 -- Sincronização em tempo real entre aparelhos.
 alter table public.campanhas replica identity full;
 do $$
